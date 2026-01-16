@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>S.M Store - متجر الهواتف الذكية والإكسسوارات</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <i class="fas fa-mobile-alt"></i>
+            <span>S.M Store</span>
+          </div>
+          <button class="menu-toggle" id="menuToggle">
+            <i class="fas fa-bars"></i>
+          </button>
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#products">المنتجات</a></li>
+            <li><a href="#features">المميزات</a></li>
+            <li><a href="#contact">اتصل بنا</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-text">
+          <h1>أحدث الهواتف الذكية</h1>
+          <p>اكتشف أفضل تشكيلة من الهواتف الذكية والإكسسوارات بأسعار منافسة</p>
+          <button class="btn btn-primary">تسوق الآن</button>
+        </div>
+        <div class="hero-image">
+          <img src="images/hero-phone.png" alt="هاتف ذكي" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="container">
+        <h2 class="section-title">لماذا تختار S.M Store؟</h2>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shipping-fast"></i>
+            </div>
+            <h3>شحن سريع</h3>
+            <p>توصيل آمن وسريع لجميع أنحاء السودان</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-shield-alt"></i>
+            </div>
+            <h3>ضمان أصلي</h3>
+            <p>جميع المنتجات أصلية مع ضمان رسمي</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-headset"></i>
+            </div>
+            <h3>دعم 24/7</h3>
+            <p>فريق دعم متاح طوال الوقت لمساعدتك</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <i class="fas fa-undo"></i>
+            </div>
+            <h3>إرجاع سهل</h3>
+            <p>سياسة إرجاع مرنة وسهلة بدون تعقيدات</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+      <div class="container">
+        <h2 class="section-title">منتجاتنا المميزة</h2>
+
+        <!-- Product Tabs -->
+        <div class="product-tabs">
+          <button class="tab-btn active" data-category="phones">الهواتف</button>
+          <button class="tab-btn" data-category="accessories">
+            الإكسسوارات
+          </button>
+        </div>
+
+        <!-- Phones Category -->
+        <div class="products-grid" id="phones">
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/phone1.png" alt="هاتف ذكي" />
+              <span class="badge">جديد</span>
+            </div>
+            <div class="product-info">
+              <h3>iPhone 15 Pro Max</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>(245)</span>
+              </div>
+              <p class="description">
+                شاشة Super Retina XDR، معالج A17 Pro، كاميرا 48MP
+              </p>
+              <div class="price-section">
+                <span class="price">4,999ج</span>
+                <span class="original-price">5,999 ج</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-shopping-cart"></i> أضف للسلة
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/phone2.png" alt="هاتف ذكي" />
+              <span class="badge hot">الأكثر مبيعاً</span>
+            </div>
+            <div class="product-info">
+              <h3>Samsung Galaxy S24</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(512)</span>
+              </div>
+              <p class="description">
+                شاشة AMOLED 6.2 بوصة، معالج Snapdragon 8 Gen 3
+              </p>
+              <div class="price-section">
+                <span class="price">3,799 ج</span>
+                <span class="original-price">4,499 ج</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-shopping-cart"></i> أضف للسلة
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/phone1.png" alt="هاتف ذكي" />
+            </div>
+            <div class="product-info">
+              <h3>Google Pixel 8 Pro</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>(189)</span>
+              </div>
+              <p class="description">
+                كاميرا ذكية متقدمة، معالج Tensor G3، شاشة OLED
+              </p>
+              <div class="price-section">
+                <span class="price">3,499 ج</span>
+                <span class="original-price">4,199 ج</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-shopping-cart"></i> أضف للسلة
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Accessories Category -->
+        <div class="products-grid hidden" id="accessories">
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/acc1.jpg" alt="إكسسوارات" />
+              <span class="badge">عرض</span>
+            </div>
+            <div class="product-info">
+              <h3>حامل الهاتف المحمول</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(342)</span>
+              </div>
+              <p class="description">حامل قوي وآمن، يناسب جميع الهواتف</p>
+              <div class="price-section">
+                <span class="price">49 ج</span>
+                <span class="original-price">79 ج</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-shopping-cart"></i> أضف للسلة
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/acc2.jpg" alt="إكسسوارات" />
+            </div>
+            <div class="product-info">
+              <h3>كابلات الشحن السريع</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>(428)</span>
+              </div>
+              <p class="description">كابلات عالية الجودة، شحن سريع وآمن</p>
+              <div class="price-section">
+                <span class="price">29 ج</span>
+                <span class="original-price">49 ج</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-shopping-cart"></i> أضف للسلة
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+              <img src="images/acc3.jpg" alt="إكسسوارات" />
+              <span class="badge hot">جديد</span>
+            </div>
+            <div class="product-info">
+              <h3>أغطية الهاتف الفاخرة</h3>
+              <div class="rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(567)</span>
+              </div>
+              <p class="description">أغطية حماية فاخرة بتصاميم عصرية</p>
+              <div class="price-section">
+                <span class="price">99 ج</span>
+                <span class="original-price">149 ج</span>
+              </div>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-shopping-cart"></i> أضف للسلة
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <h2>اشترك في نشرتنا البريدية</h2>
+          <p>
+            احصل على أحدث العروض والمنتجات الجديدة مباشرة في بريدك الإلكتروني
+          </p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="أدخل بريدك الإلكتروني" required />
+            <button type="submit" class="btn btn-primary">اشترك الآن</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">تواصل معنا</h2>
+        <div class="contact-grid">
+          <div class="contact-card">
+            <i class="fas fa-phone"></i>
+            <h3>الهاتف</h3>
+            <p>+000 50 123 4567</p>
+            <p>+000 50 765 4321</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-envelope"></i>
+            <h3>البريد الإلكتروني</h3>
+            <p>info@smstore.com</p>
+            <p>support@smstore.com</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-map-marker-alt"></i>
+            <h3>العنوان</h3>
+            <p>الخرطوم, امدرمان</p>
+            <p>شارع الوادي,ستوب مدينة النيل</p>
+          </div>
+          <div class="contact-card">
+            <i class="fas fa-clock"></i>
+            <h3>ساعات العمل</h3>
+            <p>السبت - الخميس: 9 صباحاً - 10 مساءً</p>
+            <p>الجمعة: 2 ظهراً - 10 مساءً</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section class="social-media">
+      <div class="container">
+        <h3>تابعنا على وسائل التواصل</h3>
+        <div class="social-links">
+          <a href="#" class="social-link">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="#" class="social-link">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h4>عن المتجر</h4>
+            <p>
+              S.M Store هو متجر متخصص في بيع أحدث الهواتف الذكية والإكسسوارات
+              بأسعار منافسة وجودة عالية.
+            </p>
+          </div>
+          <div class="footer-section">
+            <h4>الروابط السريعة</h4>
+            <ul>
+              <li><a href="#home">الرئيسية</a></li>
+              <li><a href="#products">المنتجات</a></li>
+              <li><a href="#features">المميزات</a></li>
+              <li><a href="#contact">اتصل بنا</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>السياسات</h4>
+            <ul>
+              <li><a href="#">سياسة الخصوصية</a></li>
+              <li><a href="#">شروط الاستخدام</a></li>
+              <li><a href="#">سياسة الإرجاع</a></li>
+              <li><a href="#">الشروط والأحكام</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>الدفع الآمن</h4>
+            <div class="payment-methods">
+              <i class="fab fa-cc-visa"></i>
+              <i class="fab fa-cc-mastercard"></i>
+              <i class="fab fa-cc-paypal"></i>
+              <i class="fas fa-money-bill-wave"></i>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 S.M Store. جميع الحقوق محفوظة.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
